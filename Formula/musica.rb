@@ -3,7 +3,7 @@ class Musica < Formula
   homepage "https://github.com/codila125/musica"
   url "https://github.com/codila125/musica/archive/refs/tags/v0.1.0.tar.gz"
   sha256 "cc736ca583313dfbb312559911f921798359eba5826d23ec432ecb99b9c6b5a7"
-  license "NOASSERTION"
+  license "MIT"
 
   depends_on "go" => :build
   depends_on "mpv"
