@@ -1,8 +1,8 @@
 class Musica < Formula
   desc "TUI music player for Navidrome and Jellyfin"
   homepage "https://github.com/codila125/musica"
-  url "https://github.com/codila125/musica/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "ae239bc057cba36367ee11a9d8f735c0512aec36ff0d8806062fed5deba1af31"
+  url "https://github.com/codila125/musica/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "4eeb179cdd0c2b4b6b0838e0a54251e06434d2a5db819d27c8b05332fb97ef02"
   license "MIT"
 
   depends_on "go" => :build
