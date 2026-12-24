@@ -6,7 +6,8 @@ Homebrew formulae for [codila125](https://github.com/codila125)'s projects.
 
 ```bash
 brew tap codila125/tap
-brew install musica
+brew install musica          # terminal player
+brew install musica-desktop  # desktop app
 ```
 
 ## Formulae
@@ -14,6 +15,7 @@ brew install musica
 | Formula | Description |
 | --- | --- |
 | [`musica`](https://github.com/codila125/musica) | Terminal-based music player with a retro cassette UI and Jellyfin/Subsonic API support |
+| [`musica-desktop`](https://github.com/codila125/musica-app) | Music player for macOS and Linux that plays Jellyfin, Navidrome and the music on your computer |
 
 ## Notes
 
