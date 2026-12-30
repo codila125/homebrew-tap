@@ -1,29 +1,29 @@
 class MusicaDesktop < Formula
   desc "Music player for Jellyfin, Navidrome and the music on your computer"
   homepage "https://github.com/codila125/musica-app"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/codila125/musica-app/releases/download/desktop-v0.1.0/musica-desktop-0.1.0-macos-arm64.tar.gz"
-      sha256 "9a20c8fde697f6888bd3980e7d8f3d423240f305d004152a954537a64b867f03"
+      url "https://github.com/codila125/musica-app/releases/download/desktop-v0.2.0/musica-desktop-0.2.0-macos-arm64.tar.gz"
+      sha256 "e628f5d39022655926f079f74d854e8b515612c9c862f339d08fc076d68503c6"
     end
     on_intel do
-      url "https://github.com/codila125/musica-app/releases/download/desktop-v0.1.0/musica-desktop-0.1.0-macos-x86_64.tar.gz"
-      sha256 "9f043064bf8c42769ad9f757b1d8b85e33a99d86cf5181a1a5f66ea056c1d215"
+      url "https://github.com/codila125/musica-app/releases/download/desktop-v0.2.0/musica-desktop-0.2.0-macos-x86_64.tar.gz"
+      sha256 "a696636adc6468d53cabfa85feb3ec80b48bc4cdd35a3514896a833b17879ce1"
     end
     depends_on macos: :sonoma
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/codila125/musica-app/releases/download/desktop-v0.1.0/musica-desktop-0.1.0-linux-arm64.tar.gz"
-      sha256 "b1cf4a6f4eae47fb6b88285458a43746c6a5a12d3e2a41c837860895f982aaf2"
+      url "https://github.com/codila125/musica-app/releases/download/desktop-v0.2.0/musica-desktop-0.2.0-linux-arm64.tar.gz"
+      sha256 "b9ddc8c3eb2b524abc9691808b97636d7e2888b9b34b0041016c81e75850eb97"
     end
     on_intel do
-      url "https://github.com/codila125/musica-app/releases/download/desktop-v0.1.0/musica-desktop-0.1.0-linux-x86_64.tar.gz"
-      sha256 "0b01fb1c2efb7b182565979d36bc1d54ef69a4bd6bccb9de6da88964d74eb238"
+      url "https://github.com/codila125/musica-app/releases/download/desktop-v0.2.0/musica-desktop-0.2.0-linux-x86_64.tar.gz"
+      sha256 "a8c9c76a57f7d3c51c94a68c9de590af74be33ec602a87e4e4559361bedab0dd"
     end
     depends_on "alsa-lib"
     depends_on "dbus"
