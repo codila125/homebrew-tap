@@ -1,9 +1,9 @@
 cask "musica-app" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.1.0"
-  sha256 arm:   "9a20c8fde697f6888bd3980e7d8f3d423240f305d004152a954537a64b867f03",
-         intel: "9f043064bf8c42769ad9f757b1d8b85e33a99d86cf5181a1a5f66ea056c1d215"
+  version "0.2.0"
+  sha256 arm:   "e628f5d39022655926f079f74d854e8b515612c9c862f339d08fc076d68503c6",
+         intel: "a696636adc6468d53cabfa85feb3ec80b48bc4cdd35a3514896a833b17879ce1"
 
   url "https://github.com/codila125/musica-app/releases/download/desktop-v#{version}/musica-desktop-#{version}-macos-#{arch}.tar.gz"
   name "Musica"
